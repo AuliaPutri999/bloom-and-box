@@ -1,0 +1,90 @@
+/* =========================================
+   CUSTOM CSS - BLOOM & BOX
+   Override warna & styling template Agency
+   ========================================= */
+
+/* 1. Variabel Warna Utama (Rose Dust Theme) */
+:root {
+  --bs-primary: #d48c84;
+  --bs-primary-rgb: 212, 140, 132;
+  --bs-link-color: #d48c84;
+  --bs-link-hover-color: #bc756d;
+  --bloom-dark: #bc756d;
+  --bloom-soft: #faf3f2;
+}
+
+/* 2. Warna Global (Teks, Background, Link) */
+.text-primary {
+  color: var(--bs-primary) !important;
+}
+
+.bg-primary {
+  background-color: var(--bs-primary) !important;
+}
+
+a {
+  color: var(--bs-link-color);
+}
+
+a:hover {
+  color: var(--bs-link-hover-color);
+}
+
+/* 3. Tombol Utama (Button Primary) */
+.btn-primary {
+  background-color: var(--bs-primary);
+  border-color: var(--bs-primary);
+  color: #ffffff;
+}
+
+.btn-primary:hover,
+.btn-primary:focus,
+.btn-primary:active {
+  background-color: var(--bloom-dark) !important;
+  border-color: var(--bloom-dark) !important;
+  color: #ffffff;
+}
+
+/* 4. Navigasi (Navbar) */
+#mainNav .navbar-brand {
+  color: var(--bs-primary);
+  font-family: "Montserrat", sans-serif;
+  letter-spacing: 0.06em;
+}
+
+#mainNav .navbar-nav .nav-item .nav-link.active,
+#mainNav .navbar-nav .nav-item .nav-link:hover {
+  color: var(--bs-primary) !important;
+}
+
+/* 5. Katalog & Card Produk (Efek Hover Halus) */
+.card {
+  border: 1px solid #f0e6e5;
+  transition:
+    transform 0.25s ease,
+    box-shadow 0.25s ease;
+}
+
+.card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 0.5rem 1rem rgba(212, 140, 132, 0.2) !important;
+}
+
+/* 6. Form Pemesanan (pesan.php) */
+.form-control:focus,
+.form-select:focus {
+  border-color: var(--bs-primary);
+  box-shadow: 0 0 0 0.2rem rgba(212, 140, 132, 0.25);
+}
+
+.form-check-input:checked {
+  background-color: var(--bs-primary);
+  border-color: var(--bs-primary);
+}
+/* Mengganti foto banner utama dengan latar.jpeg + lapisan gelap tipis */
+header.masthead {
+  background-image: linear-gradient(rgba(0, 0, 0, 0.45), rgba(0, 0, 0, 0.45)), url("../assets/img/latar.jpeg") !important;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
